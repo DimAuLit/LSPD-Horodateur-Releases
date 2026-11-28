@@ -2,7 +2,7 @@
 
 Horodatage des procédures LSPD pour le RP FiveM : chaque étape d'une intervention (début, interpellation, droits Miranda, transport, mise en cellule…) est notée à la seconde près, en un raccourci clavier, même en jeu.
 
-- Commandes vocales : « Horodateur, étape suivante » (mot d'appel au choix) ou une touche maintenue, reconnues sur votre ordinateur par Whisper, sans internet.
+- Commandes vocales : « Horodateur, c'est parti », « Horodateur, étape suivante », « Horodateur, annule »… (mot d'appel au choix, plusieurs façons de dire chaque commande) ou une touche maintenue, reconnues sur votre ordinateur par Whisper, sans internet.
 - Overlays en jeu : suivi de l'intervention avec les étapes validées, codes radio, droits Miranda.
 - Chronologie prête à copier (tableau ou texte pour Discord) et historique des interventions.
 - Raccourcis personnalisables, notifications discrètes, aucune donnée envoyée nulle part.
