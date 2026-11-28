@@ -18,7 +18,7 @@ Prérequis : Windows 10 ou 11, 64 bits (.NET Framework 4.8, déjà inclus dans W
 
 ## Mises à jour
 
-Automatiques : au démarrage, l'application vérifie la dernière version publiée ici, la télécharge en arrière-plan et l'installe à la prochaine ouverture. Vos réglages et votre historique sont conservés. Désactivable dans **Réglages > Général**.
+Automatiques : à chaque lancement, un écran de chargement vérifie la dernière version publiée ici. S'il y en a une nouvelle, elle se télécharge (bouton **Plus tard** pour la remettre à plus tard) et s'installe aussitôt, puis l'application se rouvre ; sinon, ou sans internet, l'application s'ouvre normalement. Vos réglages et votre historique sont conservés. Désactivable dans **Réglages > Général**.
 
 ## Désinstallation
 
